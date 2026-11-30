@@ -191,28 +191,6 @@ footer.site { padding-block: 64px; text-align: center; border-top: 1px solid var
 footer.site .wrap { display: grid; gap: 20px; justify-items: center; }
 footer.site img { width: 200px; }
 footer.site p { color: var(--muted); font-size: .95rem; }
-
-
-/* Black Friday (some sozinha depois de 28/11/2026) */
-.bf { padding-top: clamp(20px, 3vw, 32px); }
-.bf a { display: block; border-radius: var(--radius); overflow: hidden; text-decoration: none; background: #2b2622; transition: transform .2s ease; }
-.bf a:hover { transform: translateY(-2px); }
-.bf img { width: 100%; }
-.bf-card { display: none; }
-@media (max-width: 640px) {
-  .bf img { display: none; }
-  .bf-card { display: grid; gap: 14px; padding: 26px 22px 24px; color: #f6efe8; }
-  .bf-pill { justify-self: start; font-size: .78rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #fff; background: #d2542b; border-radius: 999px; padding: 6px 14px; }
-  .bf-card h2 { font-size: 1.85rem; line-height: 1.2; color: #f6efe8; }
-  .bf-card h2 em { color: #e8693d; }
-  .bf-card p { font-size: 1rem; line-height: 1.5; }
-  .bf-card b { color: #f2d5be; font-weight: 600; }
-  .bf-extra { background: #f2d5be; color: #2b2622; border-radius: 12px; padding: 14px 16px; }
-  .bf-extra b { color: #2b2622; }
-  .bf-ref { border: 1.5px dashed #d2542b; border-radius: 12px; padding: 12px 16px; }
-  .bf-cta { display: inline-flex; justify-self: start; align-items: center; gap: 10px; min-height: 48px; padding: 10px 22px; border-radius: 999px; background: var(--wa); color: #fff; font-weight: 500; }
-  .bf-cta svg { width: 20px; height: 20px; }
-}
 </style>
 <style>body{margin:0}[hidden]{display:none!important}</style>
 <!-- Google Analytics -->
@@ -257,21 +235,6 @@ footer.site p { color: var(--muted); font-size: .95rem; }
 </header>
 
 <main id="inicio">
-  <!-- Black Friday: aparece só até 23:59 de 28/11/2026 (horário de Brasília). Depois disso pode apagar este bloco. -->
-  <div class="bf wrap" id="black-friday" hidden>
-    <a href="https://wa.me/5511976447217?text=Ol%C3%A1%2C%20Bruna!%20Vi%20a%20promo%C3%A7%C3%A3o%20de%20Black%20Friday%20no%20site%20e%20quero%20fechar%20meu%20plano." target="_blank" rel="noopener" aria-label="Black Friday até sábado, 28/11: feche seu plano essa semana e ganhe uma sessão de Reiki ou de meditação terapêutica. Falar no WhatsApp">
-      <img src="img/black-friday-1920.jpg" srcset="img/black-friday-960.jpg 960w, img/black-friday-1920.jpg 1920w" sizes="(min-width: 1120px) 1040px, 100vw" alt="" width="1920" height="720">
-      <div class="bf-card" aria-hidden="true">
-        <span class="bf-pill">Black Friday · até 28/11</span>
-        <h2>Feche seu plano essa semana e ganhe um <em>presente</em></h2>
-        <p>Uma sessão de <b>reiki</b> ou de <b>meditação terapêutica</b>, pra você escolher.</p>
-        <p class="bf-extra"><b>E mais:</b> as 3 primeiras a fechar ganham <b>6 meses de acesso</b> ao curso <b>21 Dias de Meditação</b>.</p>
-        <p class="bf-ref"><b>Indicou e ela fechou?</b> Quem indicou também ganha a sessão. Presente pras duas!</p>
-        <span class="bf-cta"><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero meu presente</span>
-      </div>
-    </a>
-  </div>
-
   <section class="hero">
     <div class="wrap">
       <div class="hero-text">
@@ -515,11 +478,6 @@ footer.site p { color: var(--muted); font-size: .95rem; }
       var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
     });
   });
-</script>
-
-<script>
-  // Black Friday: aparece só até 23:59 de 28/11/2026 (horário de Brasília)
-  if (Date.now() < Date.parse('2026-11-29T00:00:00-03:00')) document.getElementById('black-friday').hidden = false;
 </script>
 
 <script>
