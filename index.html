@@ -490,5 +490,13 @@ footer.site p { color: var(--muted); font-size: .95rem; }
     if (nome) gtag('event', nome, { link_url: h, link_text: (a.textContent || '').trim().slice(0, 80) });
   });
 </script>
+<script>
+document.addEventListener('click', function (e) {
+  var link = e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]');
+  if (link && typeof gtag === 'function') {
+    gtag('event', 'clique_whatsapp', { link_url: link.href });
+  }
+});
+</script>
 </body>
 </html>
